@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>@imkingtate — BRAND BIBLE</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#040c1a;--slab:#0b1a2e;--slab2:#0e2035;--bd:#1a2f4a;--bd2:#243d5c;
+  --amber:#c9943a;--amberbr:#e8b85a;--amberdim:rgba(201,148,58,.3);
+  --crim:#b85050;--crimbr:#d87878;
+  --em:#7a9b85;--embr:#9bb8a3;
+  --sl-blue:#5fa8ff;
+  --purple:#9b7fd4;--purpledim:rgba(155,127,212,.15);
+  --iv:#e8edf4;--iv2:#c8cad0;--iv3:#7a92ab;--dim:#4a6080;
+  --gold:#c9ccd1;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--void);color:var(--iv);font-family:'Rajdhani',sans-serif}
+.app{display:flex;flex-direction:column;height:100dvh}
+.content{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.bnav{flex-shrink:0;background:rgba(4,12,26,.98);border-top:1px solid var(--bd2);display:flex;overflow-x:auto;scrollbar-width:none;padding:4px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+.bnav::-webkit-scrollbar{display:none}
+.nav-btn{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 10px;cursor:pointer;border:none;background:none;border-radius:8px;min-width:54px}
+.nav-btn.active{background:rgba(201,148,58,.1);border-top:2px solid var(--amber)}
+.nav-icon{font-size:14px}
+.nav-label{font-size:8px;font-weight:700;color:var(--dim);letter-spacing:.5px;text-transform:uppercase}
+.nav-btn.active .nav-label{color:var(--amberbr)}
+.sec{display:none;padding:14px 13px 60px;animation:secIn .25s ease}
+.sec.active{display:block}
+@keyframes secIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* HEADER */
+.hdr{flex-shrink:0;background:rgba(4,12,26,.97);border-bottom:1px solid var(--bd2);padding:10px 14px 10px}
+.hdr-inner{display:flex;align-items:center;gap:12px}
+.hdr-av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--amber),var(--amberbr));display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900;color:#000;border:2px solid var(--amberbr);flex-shrink:0}
+.hdr-text{}
+.hdr-handle{font-size:16px;font-weight:900;color:var(--iv);letter-spacing:.5px}
+.hdr-sub{font-size:9px;color:var(--amber);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-top:1px}
+.hdr-tagline{font-size:11px;color:var(--iv3);margin-top:5px;line-height:1.5;font-style:italic;border-top:1px solid var(--bd2);padding-top:7px}
+
+/* BASE */
+.card{background:var(--slab);border:1px solid var(--bd);border-radius:14px;padding:14px;margin-bottom:12px}
+.card2{background:var(--slab2);border:1px solid var(--bd2);border-radius:12px;padding:12px;margin-bottom:10px}
+.ct{font-size:9px;font-weight:700;color:var(--dim);letter-spacing:2px;text-transform:uppercase}
+.st{font-size:19px;font-weight:800;color:var(--iv);margin-bottom:4px}
+.ss{font-size:11px;color:var(--iv3);line-height:1.6}
+.sep{height:1px;background:linear-gradient(90deg,transparent,var(--bd2),transparent);margin:12px 0}
+.rule-list{list-style:none}
+.rule-item{display:flex;align-items:flex-start;gap:8px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.04);font-size:12px;color:var(--iv2);line-height:1.5}
+.rule-item:last-child{border-bottom:none}
+.rule-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;margin-top:4px}
+.r-amber{background:var(--amber)} .r-green{background:var(--em)} .r-blue{background:var(--sl-blue)} .r-red{background:var(--crim)} .r-purple{background:var(--purple)} .r-gold{background:var(--gold)}
+.amber-box{background:rgba(201,148,58,.08);border:1px solid rgba(201,148,58,.25);border-radius:10px;padding:12px;margin-bottom:10px;font-size:12px;color:var(--iv2);line-height:1.6}
+.amber-box strong{color:var(--amberbr);display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.green-box{background:rgba(122,155,133,.08);border:1px solid rgba(122,155,133,.25);border-radius:10px;padding:12px;margin-bottom:10px;font-size:12px;color:var(--iv2);line-height:1.6}
+.green-box strong{color:var(--embr);display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.blue-box{background:rgba(95,168,255,.07);border:1px solid rgba(95,168,255,.22);border-radius:10px;padding:12px;margin-bottom:10px;font-size:12px;color:var(--iv2);line-height:1.6}
+.blue-box strong{color:var(--sl-blue);display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.purple-box{background:rgba(155,127,212,.07);border:1px solid rgba(155,127,212,.22);border-radius:10px;padding:12px;margin-bottom:10px;font-size:12px;color:var(--iv2);line-height:1.6}
+.purple-box strong{color:var(--purple);display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.red-box{background:rgba(184,80,80,.08);border:1px solid rgba(184,80,80,.25);border-radius:10px;padding:12px;margin-bottom:10px;font-size:12px;color:var(--iv2);line-height:1.6}
+.red-box strong{color:var(--crimbr);display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.tag{display:inline-block;font-size:9px;font-weight:700;padding:2px 7px;border-radius:4px;letter-spacing:.5px;text-transform:uppercase;margin-right:4px;margin-bottom:4px}
+.tag-amber{background:rgba(201,148,58,.15);color:var(--amberbr);border:1px solid rgba(201,148,58,.3)}
+.tag-green{background:rgba(122,155,133,.15);color:var(--embr);border:1px solid rgba(122,155,133,.3)}
+.tag-blue{background:rgba(95,168,255,.1);color:var(--sl-blue);border:1px solid rgba(95,168,255,.25)}
+.tag-red{background:rgba(184,80,80,.15);color:var(--crimbr);border:1px solid rgba(184,80,80,.3)}
+.tag-purple{background:rgba(155,127,212,.12);color:var(--purple);border:1px solid rgba(155,127,212,.25)}
+.tag-gold{background:rgba(201,204,209,.08);color:var(--gold);border:1px solid rgba(201,204,209,.2)}
+
+/* IDENTITY */
+.identity-card{background:linear-gradient(160deg,rgba(201,148,58,.15),rgba(4,12,26,.97));border:1px solid rgba(201,148,58,.4);border-radius:16px;padding:20px;margin-bottom:14px;position:relative;overflow:hidden}
+.identity-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,var(--amberbr),transparent)}
+.id-label{font-size:9px;font-weight:700;color:var(--amberbr);letter-spacing:3px;text-transform:uppercase;margin-bottom:10px}
+.id-name{font-size:28px;font-weight:900;color:#fff;letter-spacing:.5px;margin-bottom:2px;text-shadow:0 0 20px rgba(201,148,58,.3)}
+.id-handle{font-size:14px;color:var(--amberbr);font-weight:700;margin-bottom:12px;font-family:'Share Tech Mono',monospace}
+.id-statement{font-size:13px;color:var(--iv2);line-height:1.8;border-top:1px solid rgba(201,148,58,.2);padding-top:12px}
+.id-statement em{color:var(--amberbr);font-style:normal;font-weight:700}
+
+.comp-card{border-radius:12px;padding:13px;margin-bottom:8px;display:flex;gap:12px;align-items:flex-start}
+.cc-koe{background:linear-gradient(135deg,rgba(95,168,255,.1),rgba(4,12,26,.9));border:1px solid rgba(95,168,255,.25)}
+.cc-hormozi{background:linear-gradient(135deg,rgba(184,80,80,.1),rgba(4,12,26,.9));border:1px solid rgba(184,80,80,.25)}
+.cc-tate{background:linear-gradient(135deg,rgba(201,204,209,.08),rgba(4,12,26,.9));border:1px solid rgba(201,204,209,.2)}
+.cc-king{background:linear-gradient(135deg,rgba(201,148,58,.14),rgba(4,12,26,.9));border:1px solid rgba(201,148,58,.35)}
+.comp-icon{font-size:22px;flex-shrink:0}
+.comp-body{}
+.comp-name{font-size:13px;font-weight:800;color:var(--iv);margin-bottom:3px}
+.comp-desc{font-size:11px;color:var(--iv3);line-height:1.5}
+.comp-diff{font-size:10px;font-weight:700;margin-top:4px}
+.cc-koe .comp-diff{color:var(--sl-blue)}
+.cc-hormozi .comp-diff{color:var(--crimbr)}
+.cc-tate .comp-diff{color:var(--gold)}
+.cc-king .comp-diff{color:var(--amberbr)}
+
+/* PILLARS */
+.pillar-card{border-radius:14px;padding:16px;margin-bottom:12px;position:relative;overflow:hidden}
+.pc1{background:linear-gradient(135deg,rgba(201,148,58,.13),rgba(4,12,26,.95));border:1px solid rgba(201,148,58,.35)}
+.pc2{background:linear-gradient(135deg,rgba(184,80,80,.1),rgba(4,12,26,.95));border:1px solid rgba(184,80,80,.28)}
+.pc3{background:linear-gradient(135deg,rgba(122,155,133,.1),rgba(4,12,26,.95));border:1px solid rgba(122,155,133,.28)}
+.pc4{background:linear-gradient(135deg,rgba(95,168,255,.08),rgba(4,12,26,.95));border:1px solid rgba(95,168,255,.22)}
+.pc5{background:linear-gradient(135deg,rgba(155,127,212,.1),rgba(4,12,26,.95));border:1px solid rgba(155,127,212,.28)}
+.pc6{background:linear-gradient(135deg,rgba(201,204,209,.07),rgba(4,12,26,.95));border:1px solid rgba(201,204,209,.18)}
+.ph{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.pi{font-size:24px}
+.pt{font-size:16px;font-weight:800;color:var(--iv)}
+.ps{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.pc1 .ps{color:var(--amberbr)} .pc2 .ps{color:var(--crimbr)} .pc3 .ps{color:var(--embr)}
+.pc4 .ps{color:var(--sl-blue)} .pc5 .ps{color:var(--purple)} .pc6 .ps{color:var(--gold)}
+.pb{font-size:12px;color:var(--iv3);line-height:1.7;margin-bottom:10px}
+.angle-list{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.do-dont{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.dd-col{}
+.dd-lbl{font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:4px}
+.dd-do .dd-lbl{color:var(--embr)} .dd-dont .dd-lbl{color:var(--crimbr)}
+.dd-item{font-size:10px;color:var(--iv3);padding:2px 0;line-height:1.4;display:flex;align-items:flex-start;gap:4px}
+.dd-do .dd-item::before{content:'✓';color:var(--embr);font-size:9px;flex-shrink:0;margin-top:1px}
+.dd-dont .dd-item::before{content:'✕';color:var(--crimbr);font-size:9px;flex-shrink:0;margin-top:1px}
+
+/* VOICE */
+.voice-example{background:var(--slab2);border-left:3px solid;border-radius:0 10px 10px 0;padding:10px 12px;margin-bottom:8px;font-size:12px;line-height:1.6}
+.ve-bad{border-color:var(--crim);color:var(--iv3)}
+.ve-good{border-color:var(--em);color:var(--iv2)}
+.ve-label{font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:4px}
+.ve-bad .ve-label{color:var(--crimbr)} .ve-good .ve-label{color:var(--embr)}
+.voice-attr{display:flex;align-items:center;gap:10px;padding:9px 12px;background:var(--slab2);border-bottom:1px solid rgba(255,255,255,.04);font-size:12px}
+.voice-attr:first-child{border-radius:10px 10px 0 0}
+.voice-attr:last-child{border-radius:0 0 10px 10px;border-bottom:none}
+.va-label{color:var(--iv2);flex:1}
+.va-val{font-size:10px;font-weight:700;font-family:'Share Tech Mono',monospace}
+.va-amber{color:var(--amberbr)} .va-green{color:var(--embr)} .va-red{color:var(--crimbr)} .va-blue{color:var(--sl-blue)}
+
+/* PLATFORM */
+.platform-card{border-radius:14px;padding:15px;margin-bottom:12px}
+.plat-ig{background:linear-gradient(135deg,rgba(131,58,180,.15),rgba(4,12,26,.95));border:1px solid rgba(131,58,180,.3)}
+.plat-x{background:linear-gradient(135deg,rgba(201,204,209,.1),rgba(4,12,26,.95));border:1px solid rgba(201,204,209,.2)}
+.plat-hd{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.plat-icon{font-size:24px}
+.plat-title{font-size:16px;font-weight:800;color:var(--iv)}
+.plat-role{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.plat-ig .plat-role{color:#c77dff} .plat-x .plat-role{color:var(--gold)}
+.plat-body{font-size:12px;color:var(--iv3);line-height:1.6;margin-bottom:10px}
+.format-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.fmt{background:rgba(0,0,0,.3);border-radius:8px;padding:8px 10px}
+.fmt-name{font-size:11px;font-weight:700;color:var(--iv);margin-bottom:2px}
+.fmt-desc{font-size:10px;color:var(--iv3);line-height:1.4}
+.fmt-freq{font-size:9px;font-weight:700;margin-top:3px}
+.plat-ig .fmt-freq{color:#c77dff} .plat-x .fmt-freq{color:var(--gold)}
+
+/* POST CARDS */
+.post-card{background:var(--slab2);border:1px solid var(--bd2);border-radius:12px;padding:12px;margin-bottom:8px}
+.post-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}
+.post-num{font-size:10px;font-weight:700;font-family:'Share Tech Mono',monospace;color:var(--amberbr)}
+.post-platform{font-size:9px;padding:2px 7px;border-radius:4px;font-weight:700;letter-spacing:.5px}
+.pp-ig{background:rgba(131,58,180,.15);color:#c77dff;border:1px solid rgba(131,58,180,.3)}
+.pp-x{background:rgba(201,204,209,.08);color:var(--gold);border:1px solid rgba(201,204,209,.2)}
+.pp-both{background:rgba(201,148,58,.12);color:var(--amberbr);border:1px solid rgba(201,148,58,.25)}
+.post-pillar{font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+.post-hook{font-size:13px;font-weight:800;color:var(--iv);line-height:1.4;margin-bottom:5px}
+.post-body{font-size:11px;color:var(--iv3);line-height:1.6}
+.post-type{font-size:9px;font-weight:700;margin-top:6px;color:var(--dim);letter-spacing:.5px}
+
+/* RULES */
+.law-row{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.04);align-items:flex-start}
+.law-row:last-child{border-bottom:none}
+.law-num{font-size:28px;font-weight:900;color:rgba(201,148,58,.2);font-family:'Share Tech Mono',monospace;line-height:1;flex-shrink:0;width:36px;text-align:center}
+.law-body{}
+.law-title{font-size:13px;font-weight:800;color:var(--iv);margin-bottom:3px}
+.law-desc{font-size:11px;color:var(--iv3);line-height:1.5}
+.never-item{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid rgba(184,80,80,.08);font-size:12px;color:var(--iv2);line-height:1.5}
+.never-item:last-child{border-bottom:none}
+.never-item::before{content:'✕';color:var(--crimbr);font-size:11px;margin-top:1px;flex-shrink:0}
+
+/* ITABS */
+.itabs{display:flex;gap:4px;margin-bottom:12px;overflow-x:auto;scrollbar-width:none}
+.itabs::-webkit-scrollbar{display:none}
+.itab{flex:0 0 auto;padding:5px 12px;background:var(--slab2);border-radius:7px;font-size:10px;font-weight:700;color:var(--dim);cursor:pointer;letter-spacing:.5px;text-transform:uppercase;border:1px solid var(--bd)}
+.itab.active{background:var(--slab);color:var(--amberbr);border-color:var(--amberdim)}
+.ipanel{display:none}
+.ipanel.active{display:block}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="hdr">
+    <div class="hdr-inner">
+      <div class="hdr-av">K</div>
+      <div class="hdr-text">
+        <div class="hdr-handle">@imkingtate</div>
+        <div class="hdr-sub">SOVEREIGN BRAND BIBLE</div>
+      </div>
+    </div>
+    <div class="hdr-tagline">Fatherhood. Discipline. Business. Built in public — from Paterson to wherever this goes.</div>
+  </div>
+
+  <div class="content">
+
+    <!-- IDENTITY TAB -->
+    <div class="sec active" id="sec-identity">
+
+      <div class="identity-card">
+        <div class="id-label">◈ THE SOVEREIGN MAN</div>
+        <div class="id-name">KING</div>
+        <div class="id-handle">@imkingtate</div>
+        <div class="id-statement">
+          25. Father of two sons. Building from <em>Paterson, NJ</em> — not after it gets easier, <em>right now while it's hard.</em> Direct sales. Creator economy. A code I live by. I document everything because <em>Amour and Sire are watching</em> — and so is every man who's trying to build something real without a blueprint.
+        </div>
+      </div>
+
+      <div class="amber-box">
+        <strong>THE TRUNK</strong>
+        Every brand that lasts is built on one irreducible truth — the thing that makes every piece of content make sense. Yours is: <strong style="color:var(--amberbr)">"I refuse to be ordinary — and I'm building proof of that in public, for my sons."</strong> Fatherhood, business, fitness, relationships, discipline, NYC, travel — all of it hangs off this. When people find you, they feel this first. Everything else is detail.
+      </div>
+
+      <div class="card">
+        <div class="ct" style="margin-bottom:10px">HOW YOU FIT — AND WHERE YOU DIFFER</div>
+        <div class="comp-card cc-koe">
+          <div class="comp-icon">🧠</div>
+          <div class="comp-body">
+            <div class="comp-name">Dan Koe</div>
+            <div class="comp-desc">Philosophy + freedom. The thinker who left the 9-5. Content IS the product. Solo, no family shown.</div>
+            <div class="comp-diff">You take from him: depth, long-form thinking, the idea that your work is an extension of yourself.</div>
+          </div>
+        </div>
+        <div class="comp-card cc-hormozi">
+          <div class="comp-icon">📈</div>
+          <div class="comp-body">
+            <div class="comp-name">Alex Hormozi</div>
+            <div class="comp-desc">Pure business. Volume. Frameworks. His wife is part of the story but business is the trunk.</div>
+            <div class="comp-diff">You take from him: specificity, numbers, results-first content, the business operator identity.</div>
+          </div>
+        </div>
+        <div class="comp-card cc-tate">
+          <div class="comp-icon">🔥</div>
+          <div class="comp-body">
+            <div class="comp-name">Tate</div>
+            <div class="comp-desc">Lifestyle + masculine ideology. The man IS the brand. Controversial by design. No children shown.</div>
+            <div class="comp-diff">You take from him: unapologetic confidence, the masculine perspective, the refusal to perform weakness.</div>
+          </div>
+        </div>
+        <div class="comp-card cc-king">
+          <div class="comp-icon">👑</div>
+          <div class="comp-body">
+            <div class="comp-name">@imkingtate — The Gap</div>
+            <div class="comp-desc">The sovereign father. Ambitious, disciplined, building — with two sons watching. Stakes none of them have.</div>
+            <div class="comp-diff">Nobody in this space is building publicly as a young father in the middle of it. That IS the brand.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card2">
+        <div class="ct" style="margin-bottom:8px">THE ONE-LINER (KNOW THIS COLD)</div>
+        <div style="font-size:15px;font-weight:800;color:var(--iv);line-height:1.5;text-align:center;padding:10px 4px">"I document the build — fatherhood, business, discipline — so my sons have a blueprint and other men don't have to figure it out alone."</div>
+      </div>
+
+      <div class="card2">
+        <div class="ct" style="margin-bottom:8px">WHO FOLLOWS YOU</div>
+        <ul class="rule-list">
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Young ambitious men (18–30)</strong> who want to build something but don't have a father figure in this lane to model</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Young fathers</strong> who are trying to balance building with being present — and feel alone in that tension</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Entrepreneurs in early stages</strong> who want the real version — not the highlight reel</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Women</strong> who respect a man who is intentional about his children and his standards</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">NYC/NJ culture adjacent</strong> — the hustle, the grind, the specific energy of building in the Northeast</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PILLARS TAB -->
+    <div class="sec" id="sec-pillars">
+      <div class="card">
+        <div class="ct" style="margin-bottom:6px">◈ THE 6 CONTENT PILLARS</div>
+        <div class="st">Everything You Post Lives Here.</div>
+        <div class="ss">Six pillars. Rotate through them. Each one serves the trunk. None of them exist in isolation — they all connect back to the sovereign man building in public.</div>
+      </div>
+
+      <!-- PILLAR 1 -->
+      <div class="pillar-card pc1">
+        <div class="ph"><span class="pi">👑</span><div><div class="pt">Fatherhood</div></div></div>
+        <div class="ps">THE DIFFERENTIATOR — NEVER SKIP THIS</div>
+        <div class="pb">This is the thing nobody else in your lane has. Two sons. Real stakes. Real difficulty. You don't post about being a perfect father — you post about <strong style="color:var(--iv)">trying to be the father they deserve while building a life that doesn't yet look like what you want it to be.</strong> That tension is what people connect to.</div>
+        <div class="angle-list">
+          <span class="tag tag-amber">Raising dominant sons</span><span class="tag tag-amber">What I teach them daily</span>
+          <span class="tag tag-amber">Legacy building</span><span class="tag tag-amber">The hard moments</span>
+          <span class="tag tag-amber">Letters to Amour & Sire</span>
+        </div>
+        <div class="do-dont">
+          <div class="dd-col dd-do">
+            <div class="dd-lbl">POST THIS</div>
+            <div class="dd-item">What you taught your sons this week</div>
+            <div class="dd-item">The tension of building vs being present</div>
+            <div class="dd-item">What you want them to see in you right now</div>
+            <div class="dd-item">Observations about raising boys to be men</div>
+          </div>
+          <div class="dd-col dd-dont">
+            <div class="dd-lbl">NEVER POST</div>
+            <div class="dd-item">Their faces without intent</div>
+            <div class="dd-item">Co-parenting drama publicly</div>
+            <div class="dd-item">Anything that could be used against you legally</div>
+            <div class="dd-item">Overly personal family situations</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PILLAR 2 -->
+      <div class="pillar-card pc2">
+        <div class="ph"><span class="pi">💰</span><div><div class="pt">Business & Income</div></div></div>
+        <div class="ps">THE PROOF — BUILDS AUTHORITY</div>
+        <div class="pb">The $120K at 22 story. The creator management work (kept brief). The income systems you're building. Direct sales philosophy. <strong style="color:var(--iv)">You don't need to reveal what you manage — just the results and the principles.</strong> People follow the operator who produces, not the one who theorizes.</div>
+        <div class="angle-list">
+          <span class="tag tag-red">$120K at 22 story</span><span class="tag tag-red">DM sales systems</span>
+          <span class="tag tag-red">Creator economy insights</span><span class="tag tag-red">Income architecture</span>
+          <span class="tag tag-red">The build in real time</span>
+        </div>
+        <div class="do-dont">
+          <div class="dd-col dd-do">
+            <div class="dd-lbl">POST THIS</div>
+            <div class="dd-item">Results without revealing clients</div>
+            <div class="dd-item">Principles and frameworks</div>
+            <div class="dd-item">The real numbers (income, savings goals)</div>
+            <div class="dd-item">Lessons from failures, not just wins</div>
+          </div>
+          <div class="dd-col dd-dont">
+            <div class="dd-lbl">NEVER POST</div>
+            <div class="dd-item">Client names or account details</div>
+            <div class="dd-item">Fake income screenshots</div>
+            <div class="dd-item">Flexing before the results are real</div>
+            <div class="dd-item">Content that gives away client identity</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PILLAR 3 -->
+      <div class="pillar-card pc3">
+        <div class="ph"><span class="pi">⚡</span><div><div class="pt">Fitness & Discipline</div></div></div>
+        <div class="ps">THE PROOF OF SELF-MASTERY</div>
+        <div class="pb">The 180 physique goal. PPL. Weed-free June. The daily habits. <strong style="color:var(--iv)">Fitness content works because it's visual proof that you do what you say.</strong> The body is a public ledger of your discipline. You don't have to post every workout — you post the philosophy and the results.</div>
+        <div class="angle-list">
+          <span class="tag tag-green">The 180 journey</span><span class="tag tag-green">PPL breakdowns</span>
+          <span class="tag tag-green">Discipline philosophy</span><span class="tag tag-green">Weed-free decision</span>
+          <span class="tag tag-green">Morning routines</span>
+        </div>
+        <div class="do-dont">
+          <div class="dd-col dd-do">
+            <div class="dd-lbl">POST THIS</div>
+            <div class="dd-item">Progress, not perfection</div>
+            <div class="dd-item">The why behind the discipline</div>
+            <div class="dd-item">Weed-free decision + what changed</div>
+            <div class="dd-item">Training + fatherhood overlap</div>
+          </div>
+          <div class="dd-col dd-dont">
+            <div class="dd-lbl">NEVER POST</div>
+            <div class="dd-item">Only gym selfies with no substance</div>
+            <div class="dd-item">Supplement promotion before trust is built</div>
+            <div class="dd-item">Shaming others' bodies or choices</div>
+            <div class="dd-item">Skipping the philosophy for the aesthetic</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PILLAR 4 -->
+      <div class="pillar-card pc4">
+        <div class="ph"><span class="pi">🤝</span><div><div class="pt">Relationships</div></div></div>
+        <div class="ps">BOTH CAREFULLY — THE VIRAL LANE</div>
+        <div class="pb">This is your most viral potential and your most dangerous territory. <strong style="color:var(--iv)">The "both carefully" rule means: masculine perspective without becoming a red pill caricature. Father lens without exposing your family. Real opinions without making specific people targets.</strong> Tate got banned for going too far. You go far enough to be interesting without the liability.</div>
+        <div class="angle-list">
+          <span class="tag tag-blue">Raising sons as a mission</span><span class="tag tag-blue">Standards without extremism</span>
+          <span class="tag tag-blue">Co-parenting philosophy</span><span class="tag tag-blue">What real loyalty looks like</span>
+          <span class="tag tag-blue">What men get wrong</span>
+        </div>
+        <div class="do-dont">
+          <div class="dd-col dd-do">
+            <div class="dd-lbl">POST THIS</div>
+            <div class="dd-item">What you believe about relationships</div>
+            <div class="dd-item">The father lens: what sons learn from watching their father</div>
+            <div class="dd-item">Standards — yours, what you hold others to</div>
+            <div class="dd-item">The hard truth about loyalty and tolerance</div>
+          </div>
+          <div class="dd-col dd-dont">
+            <div class="dd-lbl">NEVER POST</div>
+            <div class="dd-item">Identifiable details about your BM</div>
+            <div class="dd-item">Hateful generalizations about women</div>
+            <div class="dd-item">Anything that could affect custody</div>
+            <div class="dd-item">Posting in the heat of an argument</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PILLAR 5 -->
+      <div class="pillar-card pc5">
+        <div class="ph"><span class="pi">🌆</span><div><div class="pt">NYC & Lifestyle</div></div></div>
+        <div class="ps">THE AESTHETIC — MAKES THE BRAND VISUAL</div>
+        <div class="pb">NYC is a character in your story. The energy, the architecture, the culture, the contrast with Paterson. Travel as aspiration and reward. <strong style="color:var(--iv)">Lifestyle content isn't flexing — it's showing people the world you're building toward and the one you're already moving through.</strong> This is what makes the brand feel alive, not just ideological.</div>
+        <div class="angle-list">
+          <span class="tag tag-purple">NYC walks and observations</span><span class="tag tag-purple">Paterson → Hackensack → beyond</span>
+          <span class="tag tag-purple">Travel as a reward for discipline</span><span class="tag tag-purple">The environment you're building toward</span>
+        </div>
+        <div class="do-dont">
+          <div class="dd-col dd-do">
+            <div class="dd-lbl">POST THIS</div>
+            <div class="dd-item">NYC observations with a point of view</div>
+            <div class="dd-item">The journey from where you are to Ivy Green</div>
+            <div class="dd-item">Travel that connects to the mission</div>
+            <div class="dd-item">Environment as a reflection of standards</div>
+          </div>
+          <div class="dd-col dd-dont">
+            <div class="dd-lbl">NEVER POST</div>
+            <div class="dd-item">Lifestyle you can't actually afford yet</div>
+            <div class="dd-item">Rented or borrowed context as yours</div>
+            <div class="dd-item">Disconnected from the story you're telling</div>
+            <div class="dd-item">Just aesthetics without a caption that means something</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PILLAR 6 -->
+      <div class="pillar-card pc6">
+        <div class="ph"><span class="pi">🧠</span><div><div class="pt">Mindset & Philosophy</div></div></div>
+        <div class="ps">THE DEPTH — BUILDS CULT LOYALTY</div>
+        <div class="pb">Your SOVEREIGN laws. The INTJ operating system. Stoic influences. The way you process situations. <strong style="color:var(--iv)">This is the content that makes people feel like you see what they can't articulate.</strong> This is what turns followers into believers. This is the Dan Koe lane, adapted to your specific life and stakes.</div>
+        <div class="angle-list">
+          <span class="tag tag-gold">Personal laws</span><span class="tag tag-gold">INTJ observations</span>
+          <span class="tag tag-gold">Decision-making frameworks</span><span class="tag tag-gold">Patience as a weapon</span>
+          <span class="tag tag-gold">The SOVEREIGN system</span>
+        </div>
+        <div class="do-dont">
+          <div class="dd-col dd-do">
+            <div class="dd-lbl">POST THIS</div>
+            <div class="dd-item">Observations from your actual experience</div>
+            <div class="dd-item">The mental models you use to make decisions</div>
+            <div class="dd-item">What being an INTJ father and builder actually means</div>
+            <div class="dd-item">The war between emotion and strategy in real time</div>
+          </div>
+          <div class="dd-col dd-dont">
+            <div class="dd-lbl">NEVER POST</div>
+            <div class="dd-item">Recycled quotes with no original thought</div>
+            <div class="dd-item">Generic "mindset" content that could be anyone</div>
+            <div class="dd-item">Philosophical without personal stakes</div>
+            <div class="dd-item">Preaching without showing you live it</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VOICE TAB -->
+    <div class="sec" id="sec-voice">
+      <div class="card">
+        <div class="ct" style="margin-bottom:6px">◈ THE VOICE GUIDE</div>
+        <div class="st">How You Sound Is The Brand.</div>
+        <div class="ss">Your voice is the thing that can't be copied. It's not the topics — anyone can talk about fatherhood and business. It's the specific way you see and say things. This section defines that.</div>
+      </div>
+
+      <div class="amber-box">
+        <strong>THE CORE VOICE PRINCIPLE</strong>
+        Thomas Shelby doesn't explain himself. He states. He observes. He decides. Your voice should have that quality — certain without arrogance, direct without cruelty, calm without being cold. You're not performing confidence. You're demonstrating it through how you write.
+      </div>
+
+      <div>
+        <div class="voice-attr"><span class="va-label">Tone</span><span class="va-val va-amber">Direct. Grounded. Certain. Never desperate.</span></div>
+        <div class="voice-attr"><span class="va-label">Register</span><span class="va-val va-amber">Real — not polished, not raw. Refined street.</span></div>
+        <div class="voice-attr"><span class="va-label">Vocabulary</span><span class="va-val va-amber">How you actually talk. Not academic, not hood.</span></div>
+        <div class="voice-attr"><span class="va-label">Humor</span><span class="va-val va-blue">Dry. Observational. Rare — makes it land harder.</span></div>
+        <div class="voice-attr"><span class="va-label">Vulnerability</span><span class="va-val va-green">Strategic. Real. Never for sympathy.</span></div>
+        <div class="voice-attr"><span class="va-label">Opinions</span><span class="va-val va-amber">Strong. Stated as truth, not debate.</span></div>
+        <div class="voice-attr"><span class="va-label">Emotion</span><span class="va-val va-blue">Present but controlled. Felt, not performed.</span></div>
+        <div class="voice-attr"><span class="va-label">Length</span><span class="va-val va-amber">Short when the thought is complete. Long when depth is required.</span></div>
+      </div>
+
+      <div class="sep"></div>
+      <div class="ct" style="margin-bottom:10px">VOICE IN PRACTICE — BAD VS GOOD</div>
+
+      <div class="voice-example ve-bad">
+        <div class="ve-label">❌ WRONG — Generic, could be anyone</div>
+        "Discipline is the key to success. Wake up early, work hard, stay focused. The grind doesn't lie. Stay consistent and you'll get there. Drop a 🔥 if you agree."
+      </div>
+      <div class="voice-example ve-good">
+        <div class="ve-label">✓ RIGHT — Specific, unmistakably you</div>
+        "I woke up at 7am in a house that isn't mine, in a city I'm trying to leave, and went straight to work. Not because I'm motivated. Because Amour and Sire are going to be whatever they watch me be right now."
+      </div>
+
+      <div class="voice-example ve-bad" style="margin-top:10px">
+        <div class="ve-label">❌ WRONG — Red pill caricature</div>
+        "Women don't respect weak men. If she's not submissive she's not wife material. Alpha males know their worth. Real men don't chase."
+      </div>
+      <div class="voice-example ve-good">
+        <div class="ve-label">✓ RIGHT — Strong perspective without the liability</div>
+        "What a man tolerates defines him more than what he achieves. I learned that the expensive way. Some lessons only cost you once if you're paying attention."
+      </div>
+
+      <div class="voice-example ve-bad" style="margin-top:10px">
+        <div class="ve-label">❌ WRONG — Humble bragging / performing success</div>
+        "Grateful for everything God has given me. The vision is coming together. Big things loading 🙏🔒"
+      </div>
+      <div class="voice-example ve-good">
+        <div class="ve-label">✓ RIGHT — Real stakes, real story</div>
+        "Made $120K at 22 through DMs and direct sales. At 25 I'm making less than half of that. Not a failure story — a refocus story. Building the right thing this time."
+      </div>
+
+      <div class="sep"></div>
+      <div class="ct" style="margin-bottom:10px">CAPTION STRUCTURE THAT WORKS</div>
+
+      <div class="card2">
+        <ul class="rule-list">
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Line 1:</strong> The hook — a statement that stops the scroll. Specific. Slightly incomplete. Makes them need the next line.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Lines 2–4:</strong> The context or the turn. Where the real thought lives. Your actual perspective.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Last line:</strong> The landing. A truth. A question. A call to action. Something that makes them save or share.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">No emojis in every line.</strong> One, max two, placed intentionally. Emojis everywhere signal low seriousness.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">No hashtag spam.</strong> 3–5 relevant ones max, placed in comments or at the very end.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PLATFORM TAB -->
+    <div class="sec" id="sec-platform">
+      <div class="card">
+        <div class="ct" style="margin-bottom:6px">◈ PLATFORM STRATEGY</div>
+        <div class="st">Same Person. Different Energy.</div>
+        <div class="ss">Instagram and X are not the same platform with the same content posted twice. They require different formats, different rhythms, and serve different functions in the brand. Here's how to use both.</div>
+      </div>
+
+      <div class="platform-card plat-ig">
+        <div class="plat-hd">
+          <span class="plat-icon">📲</span>
+          <div><div class="plat-title">Instagram</div><div class="plat-role">VISUAL IDENTITY + LIFESTYLE</div></div>
+        </div>
+        <div class="plat-body">Instagram is where people see you. The aesthetic, the face, the life. Reels get reach — new people. Feed posts build the archive — what someone sees when they check your profile. Stories are the daily raw access — behind the scenes, real time. <strong style="color:var(--iv)">Every Instagram visit should feel like entering a world — yours specifically.</strong></div>
+        <div class="format-grid">
+          <div class="fmt"><div class="fmt-name">Reels (15–60s)</div><div class="fmt-desc">Hook in 1 second. One idea. Strong opinion or observation. No fluff.</div><div class="fmt-freq">5×/week</div></div>
+          <div class="fmt"><div class="fmt-name">Feed Posts</div><div class="fmt-desc">High quality visual + substantive caption. This is your archive.</div><div class="fmt-freq">3×/week</div></div>
+          <div class="fmt"><div class="fmt-name">Stories</div><div class="fmt-desc">Daily life. Real time. The NYC walks, the gym, with the boys. Raw access.</div><div class="fmt-freq">Daily</div></div>
+          <div class="fmt"><div class="fmt-name">Carousel</div><div class="fmt-desc">Lists, frameworks, multi-part thoughts. High save rate = algorithm boost.</div><div class="fmt-freq">2×/week</div></div>
+        </div>
+      </div>
+
+      <div class="platform-card plat-x">
+        <div class="plat-hd">
+          <span class="plat-icon">✕</span>
+          <div><div class="plat-title">X / Twitter</div><div class="plat-role">INTELLECTUAL BRAND + DEPTH</div></div>
+        </div>
+        <div class="plat-body">X is where people hear you think. The raw opinion, the thread, the observation in real time. X rewards specificity and controversy more than Instagram. <strong style="color:var(--iv)">Your most powerful thoughts go here as threads. Your most controversial (but defensible) opinions go here first — if they land, repurpose to IG.</strong></div>
+        <div class="format-grid">
+          <div class="fmt"><div class="fmt-name">Single Post</div><div class="fmt-desc">One sharp thought. Under 280 characters. No padding. Stand-alone truth.</div><div class="fmt-freq">3×/day</div></div>
+          <div class="fmt"><div class="fmt-name">Threads</div><div class="fmt-desc">Expanded ideas. Stories. Frameworks. The depth IG captions can't hold.</div><div class="fmt-freq">3×/week</div></div>
+          <div class="fmt"><div class="fmt-name">Replies</div><div class="fmt-desc">Engage in conversations in your niche. This is organic growth on X.</div><div class="fmt-freq">Daily</div></div>
+          <div class="fmt"><div class="fmt-name">Quote Posts</div><div class="fmt-desc">Add your perspective to trending conversations. Expands reach fast.</div><div class="fmt-freq">2×/week</div></div>
+        </div>
+      </div>
+
+      <div class="amber-box">
+        <strong>THE REPURPOSE RULE</strong>
+        One idea, two platforms, different formats. A thread on X becomes a carousel on IG. A Reel on IG becomes a post with a clip on X. You don't create twice — you translate once. This is how you maintain daily output without burning out.
+      </div>
+
+      <div class="card2">
+        <div class="ct" style="margin-bottom:8px">THE JUNE POSTING SCHEDULE</div>
+        <ul class="rule-list">
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Morning (7:15am):</strong> Create one piece of content before anything else. Voice memo → caption or thread.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Post by 9am on IG.</strong> Morning posting captures the first scroll of the day — highest attention.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Post 3× on X daily.</strong> Morning, midday, evening. Single thoughts take 2 minutes each.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Stories: daily, unstaged.</strong> The gym. The walk. The boys. The city. No caption needed.</li>
+          <li class="rule-item"><span class="rule-dot r-amber"></span><strong style="color:var(--iv)">Friday: the offer post.</strong> Once a week, you tell people what you do and how to work with you.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- POSTS TAB -->
+    <div class="sec" id="sec-posts">
+      <div class="card">
+        <div class="ct" style="margin-bottom:6px">◈ FIRST 30 POSTS</div>
+        <div class="st">June 1 – June 30.</div>
+        <div class="ss">Every post mapped. The first 7 are your story arc — who you are and why they should follow. After that it's the pillar rotation. These are starting points — say it in your voice.</div>
+      </div>
+
+      <div class="itabs">
+        <button class="itab active" onclick="si('posts','wk1',this)">WEEK 1</button>
+        <button class="itab" onclick="si('posts','wk2',this)">WEEK 2</button>
+        <button class="itab" onclick="si('posts','wk3',this)">WEEK 3</button>
+        <button class="itab" onclick="si('posts','wk4',this)">WEEK 4</button>
+      </div>
+
+      <div class="ipanel active" id="posts-wk1">
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 01</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">🔥 THE INTRODUCTION</div>
+          <div class="post-hook">"25 years old. 2 sons. Paterson, NJ. No car. Not where I want to be. Building in public anyway — because they're watching."</div>
+          <div class="post-body">Drop the real context. Where you are, what you're building, why you're documenting it. This post exists so every future post has a foundation. Raw. No filter. This is the hardest post to write and the most important one to publish.</div>
+          <div class="post-type">FORMAT: Caption + strong photo or short clip of you | GOAL: Let the right people find you immediately</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 02</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">💰 THE PROOF</div>
+          <div class="post-hook">"I made $120K at 22 through DMs. No funnel. No ads. No big audience. Just conversations that closed."</div>
+          <div class="post-body">Tell the story of how. Specific. Numbers. What you actually did. This anchors your credibility for every business post you make after this. People need to know what you've done before they care what you think.</div>
+          <div class="post-type">FORMAT: Thread on X, Carousel on IG | GOAL: Establish business authority</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 03</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">👑 FATHERHOOD</div>
+          <div class="post-hook">"I don't want my sons to see a man who got everything. I want them to see a man who built it — while it was hard, while it was uncertain, without flinching."</div>
+          <div class="post-body">The father angle, introduced. Why you're building. What Amour and Sire represent to you as motivation. This post will be the one people share — it connects to something universal.</div>
+          <div class="post-type">FORMAT: Single post on X, caption post IG | GOAL: Emotional connection, shareability</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 04</span><span class="post-platform pp-x">X THREAD</span></div>
+          <div class="post-pillar">🧠 MINDSET</div>
+          <div class="post-hook">"The 3 beliefs that keep most men from building anything real (and the ones I replaced them with)"</div>
+          <div class="post-body">Your actual philosophy on the mental blocks you've faced. Self-belief, environment, patience. Real things you've worked through. This is the thought leadership post — establishes you as someone who has thought deeply, not just worked hard.</div>
+          <div class="post-type">FORMAT: Thread | GOAL: Saves, shares, followers who think</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 05</span><span class="post-platform pp-ig">IG REEL</span></div>
+          <div class="post-pillar">⚡ FITNESS</div>
+          <div class="post-hook">"I stopped smoking weed this month. Day 5. Here's what nobody tells you about the first week."</div>
+          <div class="post-body">Document the weed-free decision in real time. What's changed mentally. What's harder. What's better. This kind of real-time vulnerable content performs because it's happening now — not a highlight reel from the other side.</div>
+          <div class="post-type">FORMAT: Reel, talking to camera | GOAL: Relatability, consistency proof</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 06</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">🤝 RELATIONSHIPS</div>
+          <div class="post-hook">"What a man tolerates, he teaches. His sons, his partner, his circle. Most men don't realize they're the one setting the standard."</div>
+          <div class="post-body">The relationship pillar, introduced carefully. Strong perspective. About standards and what they signal. No specific people. No drama. Just a sharp observation that makes men nod and makes women interested in who's behind the account.</div>
+          <div class="post-type">FORMAT: Single post | GOAL: Viral potential, conversation starter</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 07</span><span class="post-platform pp-ig">IG CAROUSEL</span></div>
+          <div class="post-pillar">🌆 NYC / LIFESTYLE</div>
+          <div class="post-hook">"Why I'm documenting this chapter specifically — not the one after it's figured out."</div>
+          <div class="post-body">The meta-post that explains the whole account. Why you're posting now, while it's still uncertain, instead of waiting until you win. This is the post that converts visitors to followers because it tells them exactly what this account is about.</div>
+          <div class="post-type">FORMAT: Carousel with NYC photos | GOAL: Profile follows, account clarity</div>
+        </div>
+      </div>
+
+      <div class="ipanel" id="posts-wk2">
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 08</span><span class="post-platform pp-x">X THREAD</span></div>
+          <div class="post-pillar">💰 BUSINESS</div>
+          <div class="post-hook">"The DM sales framework I used to make $120K at 22. Full breakdown, 8 parts."</div>
+          <div class="post-body">Give the actual system in detail. This is your highest-value business thread. It will be shared by people who do sales and entrepreneurship content. Establishes you as a practitioner, not a theorist.</div>
+          <div class="post-type">FORMAT: Thread | GOAL: Shares, new followers from biz community</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 09</span><span class="post-platform pp-ig">IG REEL</span></div>
+          <div class="post-pillar">👑 FATHERHOOD</div>
+          <div class="post-hook">"One thing I do with my sons every day — no phone, no agenda, just present."</div>
+          <div class="post-body">The father-in-action post. Simple, specific, visual. What the intentional daily act looks like. These posts get saved by parents and shared by people who wish they'd had this modeled for them.</div>
+          <div class="post-type">FORMAT: Reel | GOAL: Saves, shares among parents</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 10</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">⚡ DISCIPLINE</div>
+          <div class="post-hook">"Day 10 weed-free. The real update — what got clearer, what got harder, what I didn't expect."</div>
+          <div class="post-body">Real-time documentation of the weed-free June decision. People are invested in ongoing stories. This post rewards the people who followed after post 05.</div>
+          <div class="post-type">FORMAT: Caption post | GOAL: Retention, community building</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 11</span><span class="post-platform pp-x">X</span></div>
+          <div class="post-pillar">🤝 RELATIONSHIPS</div>
+          <div class="post-hook">"Co-parenting is one of the hardest things I've navigated. Not because of logistics — because of who you have to become to do it with integrity."</div>
+          <div class="post-body">The father lens on the relationship pillar. Real, without revealing details. This post will resonate deeply with fathers and single parents. The response to this one tells you a lot about who's in your audience.</div>
+          <div class="post-type">FORMAT: Single post | GOAL: Deep resonance, new fathers in audience</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 12-14</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">🔄 CONTINUE ROTATION</div>
+          <div class="post-hook">Mindset framework. NYC lifestyle visual. Business insight. Keep the pillars rotating.</div>
+          <div class="post-body">By week 2 you should have a feel for what's landing. Double down on the formats and angles getting the most response. The rotation is the strategy — never let the account feel like only one thing.</div>
+          <div class="post-type">FORMAT: Mix of all formats | GOAL: Continued audience growth</div>
+        </div>
+      </div>
+
+      <div class="ipanel" id="posts-wk3">
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 15</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">📊 MID-MONTH UPDATE</div>
+          <div class="post-hook">"15 days of posting every day. Here's what changed — in the numbers and in me."</div>
+          <div class="post-body">The transparency post. Followers gained, content that hit, what surprised you about showing up daily. This builds trust — you're not just documenting the life, you're documenting the build itself.</div>
+          <div class="post-type">FORMAT: Thread / carousel | GOAL: Meta-content, trust building</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 16</span><span class="post-platform pp-ig">IG REEL</span></div>
+          <div class="post-pillar">🌆 NYC</div>
+          <div class="post-hook">"What walking through New York City teaches you about ambition that no book can."</div>
+          <div class="post-body">NYC as a character. A walking observation — shot on your phone, talked over. The city's energy is your backdrop. This is the lifestyle + philosophy crossover content that performs well visually.</div>
+          <div class="post-type">FORMAT: Reel, walking footage | GOAL: Aesthetic followers, NYC community</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 17–21</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">🔄 ROTATION + FAMILY OUTING</div>
+          <div class="post-hook">Document the family outing (June 21). Fatherhood content peak week. Business insight. Relationship post.</div>
+          <div class="post-body">Week 3 is when your best content happens — you've found your rhythm. The family outing becomes content that shows who you are in a way no caption can. Real moments. Document them. Post the best one.</div>
+          <div class="post-type">FORMAT: Mix | GOAL: Community depth, emotional peaks</div>
+        </div>
+      </div>
+
+      <div class="ipanel" id="posts-wk4">
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 22</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">💰 BUSINESS OFFER</div>
+          <div class="post-hook">"I'm taking on 2 more creators to manage. If you're building a content business and want someone who's been in the backend — DM me."</div>
+          <div class="post-body">Week 4 you've earned the right to make an offer. Your audience knows who you are by now. Brief mention of the work — no details about the content type. The offer drives inbound creator inquiries for Veldt.</div>
+          <div class="post-type">FORMAT: Single post | GOAL: Agency leads, direct revenue</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 23-29</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">🔄 BEST OF ROTATION</div>
+          <div class="post-hook">Weed-free month completion post. Sons content. The June business update. Philosophy thread.</div>
+          <div class="post-body">By now you know what your audience responds to. Push more of that. Save your strongest pieces for the end of the week when engagement is highest (Thu–Sat).</div>
+          <div class="post-type">FORMAT: Mix | GOAL: Retention + conversion</div>
+        </div>
+        <div class="post-card">
+          <div class="post-hd"><span class="post-num">POST 30</span><span class="post-platform pp-both">IG + X</span></div>
+          <div class="post-pillar">📅 THE JUNE RECAP</div>
+          <div class="post-hook">"30 days ago I had no brand, no offer, and no proof this would work. Here's exactly what June built."</div>
+          <div class="post-body">The full month recap. Followers gained. Content that hit. What you earned. What you learned. What July looks like. This post is your single best recruitment tool for new followers — it tells the complete story in one place.</div>
+          <div class="post-type">FORMAT: Thread on X, Carousel on IG | GOAL: Converts profile visitors to followers, sets up July</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RULES TAB -->
+    <div class="sec" id="sec-rules">
+      <div class="card">
+        <div class="ct" style="margin-bottom:6px">◈ THE BRAND LAWS</div>
+        <div class="st">What You Always Do. What You Never Do.</div>
+        <div class="ss">The rules that protect the brand from the moments when emotion overrides strategy. Read these before you post anything you're unsure about.</div>
+      </div>
+
+      <div class="card2" style="margin-bottom:12px">
+        <div class="ct" style="color:var(--embr);margin-bottom:10px">THE LAWS — ALWAYS</div>
+        <div class="law-row">
+          <div class="law-num">I</div>
+          <div class="law-body"><div class="law-title">Document, don't perform.</div><div class="law-desc">Every piece of content should feel like it exists because it's true — not because it's strategic. The strategy is in what you choose to document. The honesty is in how.</div></div>
+        </div>
+        <div class="law-row">
+          <div class="law-num">II</div>
+          <div class="law-body"><div class="law-title">The sons are the filter.</div><div class="law-desc">Before posting anything — ask: if Amour and Sire read this at 18, would it make them proud? If the answer is unclear, don't post it.</div></div>
+        </div>
+        <div class="law-row">
+          <div class="law-num">III</div>
+          <div class="law-body"><div class="law-title">One account, one identity.</div><div class="law-desc">@imkingtate is not a persona. It's you. There's no version of you in content that doesn't match who you are offline. The moment those two diverge, the brand collapses.</div></div>
+        </div>
+        <div class="law-row">
+          <div class="law-num">IV</div>
+          <div class="law-body"><div class="law-title">Post in your window, not your wound.</div><div class="law-desc">Hard moments are content — after you've processed them. Not during. Never post from inside the emotion. Process first. Then share the perspective, not the raw feeling.</div></div>
+        </div>
+        <div class="law-row">
+          <div class="law-num">V</div>
+          <div class="law-body"><div class="law-title">Consistency over virality.</div><div class="law-desc">One viral post followed by two weeks of silence kills a brand. 30 posts over 30 days — even if none of them go viral — builds one. Show up every day regardless of the numbers.</div></div>
+        </div>
+      </div>
+
+      <div class="card2">
+        <div class="ct" style="color:var(--crimbr);margin-bottom:10px">THE HARD LIMITS — NEVER</div>
+        <div class="never-item">Post about your BM in any way that identifies her or could be used in court. The internet is permanent. The custody situation is real.</div>
+        <div class="never-item">Fake a lifestyle you're not living yet. The credibility of this brand is built on real stakes. The moment you perform wealth you don't have, it's over.</div>
+        <div class="never-item">Post angry. The Shelby protocol applies to content. If you wouldn't say it calmly to someone's face, don't post it.</div>
+        <div class="never-item">Reveal what content you manage, which platforms, or anything that could identify creators you work with.</div>
+        <div class="never-item">Chase trends that have nothing to do with who you are. A trending audio or meme that doesn't fit your brand confuses your audience and dilutes the identity.</div>
+        <div class="never-item">Post your sons' faces without intent. Occasional, purposeful content featuring them is fine. Constant posting of their images is a privacy and safety liability.</div>
+        <div class="never-item">Disappear. The worst thing you can do to a growing brand is go silent. If you miss a day, you don't address it — you just show back up.</div>
+      </div>
+
+      <div class="amber-box">
+        <strong>THE FINAL LAW</strong>
+        The brand isn't built in the post that performs. It's built in the one nobody notices but you posted anyway, at 7am, while things were hard, because you said you would. Amour and Sire will read all of this someday. Build something worth reading.
+      </div>
+    </div>
+
+  </div>
+
+  <div class="bnav">
+    <button class="nav-btn active" onclick="sw('identity',this)"><span class="nav-icon">👑</span><span class="nav-label">IDENTITY</span></button>
+    <button class="nav-btn" onclick="sw('pillars',this)"><span class="nav-icon">🏛️</span><span class="nav-label">PILLARS</span></button>
+    <button class="nav-btn" onclick="sw('voice',this)"><span class="nav-icon">🎙️</span><span class="nav-label">VOICE</span></button>
+    <button class="nav-btn" onclick="sw('platform',this)"><span class="nav-icon">📡</span><span class="nav-label">PLATFORM</span></button>
+    <button class="nav-btn" onclick="sw('posts',this)"><span class="nav-icon">✍️</span><span class="nav-label">POSTS</span></button>
+    <button class="nav-btn" onclick="sw('rules',this)"><span class="nav-icon">📜</span><span class="nav-label">LAWS</span></button>
+  </div>
+</div>
+
+<script>
+function sw(name,btn){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('sec-'+name).classList.add('active');
+  btn.classList.add('active');
+  document.querySelector('.content').scrollTop=0;
+}
+function si(section,panel,btn){
+  const pre=section+'-';
+  document.querySelectorAll('[id^="'+pre+'"]').forEach(p=>p.classList.remove('active'));
+  document.getElementById(pre+panel).classList.add('active');
+  btn.closest('.itabs').querySelectorAll('.itab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
